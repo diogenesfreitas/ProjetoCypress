@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1755470400289' stop='1755470433518'>
+    <name>Realizar Compra</name>
+    <title>Realizar Compra</title>
+    <test-cases>
+        <test-case start='1755470400289' status='passed' stop='1755470433518'>
+            <name>Realizar compra na categoria Men - Tshirts</name>
+            <title>Realizar compra na categoria Men - Tshirts</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

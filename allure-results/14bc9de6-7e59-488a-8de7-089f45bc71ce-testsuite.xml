@@ -1,0 +1,15 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1755470320754' stop='1755470359840'>
+    <name>Excluir Cadastro</name>
+    <title>Excluir Cadastro</title>
+    <test-cases>
+        <test-case start='1755470320755' status='passed' stop='1755470359840'>
+            <name>Deletar conta de usuário</name>
+            <title>Deletar conta de usuário</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

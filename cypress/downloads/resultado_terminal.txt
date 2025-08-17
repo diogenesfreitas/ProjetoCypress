@@ -1,0 +1,278 @@
+jdiogenes@21LAPBRJ224Z2D5 MINGW64 ~/Downloads/MeuProjetoCypress/ProjetoCypress (main)
+$ npm run cy:run
+
+> projetocypress@1.0.0 cy:run
+> npx cypress run --browser=chrome --spec cypress/e2e --reporter mocha-allure-reporter
+
+
+
+DevTools listening on ws://127.0.0.1:62919/devtools/browser/df5ce544-fbf8-4ca0-b6f4-e08f71c0d4cd
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        14.0.0                                                                         │
+  │ Browser:        Chrome 139 (headless)                                                          │
+  │ Node Version:   v22.17.1 (C:\Program Files\nodejs\node.exe)                                    │
+  │ Specs:          4 found (ExcluirCadastro.cy.js, RealizarCadastro.cy.js, RealizarCompra.cy.js,  │
+  │                 RealizarLogin.cy.js)                                                           │
+  │ Searched:       C:\Users\jdiogenes\Downloads\MeuProjetoCypress\ProjetoCypress\cypress\e2e      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  ExcluirCadastro.cy.js                                                           (1 of 4)
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      0                                                                                │
+  │ Failing:      1                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     28 seconds                                                                       │
+  (Screenshots)
+
+  -  C:\Users\jdiogenes\Downloads\MeuProjetoCypress\ProjetoCypress\cypress\screenshot     (1264x625)
+     s\ExcluirCadastro.cy.js\Excluir Cadastro -- Deletar conta de usuário (failed).pn
+     g
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  RealizarCadastro.cy.js                                                          (2 of 4)
+>
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      1                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  1                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     18 seconds                                                                       │
+  │ Spec Ran:     RealizarCadastro.cy.js                                                           │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  C:\Users\jdiogenes\Downloads\MeuProjetoCypress\ProjetoCypress\cypress\screenshot     (1264x625)
+     s\RealizarCadastro.cy.js\Realizar Cadastro -- Realizar cadastro com sucesso (fai
+     led).png
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  RealizarCompra.cy.js                                                            (3 of 4)
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     28 seconds                                                                       │
+  │ Spec Ran:     RealizarCompra.cy.js                                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  RealizarLogin.cy.js                                                             (4 of 4)
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     21 seconds                                                                       │
+  │ Spec Ran:     RealizarLogin.cy.js                                                              │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✖  ExcluirCadastro.cy.js                    00:28        1        -        1        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✖  RealizarCadastro.cy.js                   00:18        2        1        1        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  RealizarCompra.cy.js                     00:28        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  RealizarLogin.cy.js                      00:21        3        3        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✖  2 of 4 failed (50%)                      01:36        7        5        2        -        -
+
+
+jdiogenes@21LAPBRJ224Z2D5 MINGW64 ~/Downloads/MeuProjetoCypress/ProjetoCypress (main)
+$ npm run cy:run
+
+> projetocypress@1.0.0 cy:run
+> npx cypress run --browser=chrome --spec cypress/e2e --reporter mocha-allure-reporter
+
+
+
+DevTools listening on ws://127.0.0.1:63923/devtools/browser/f6d5401f-25ae-4bc2-8e0f-45ea6f23c549
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        14.0.0                                                                         │
+  │ Browser:        Chrome 139 (headless)                                                          │
+  │ Node Version:   v22.17.1 (C:\Program Files\nodejs\node.exe)                                    │
+  │ Specs:          4 found (ExcluirCadastro.cy.js, RealizarCadastro.cy.js, RealizarCompra.cy.js,  │
+  │                 RealizarLogin.cy.js)                                                           │
+  │ Searched:       C:\Users\jdiogenes\Downloads\MeuProjetoCypress\ProjetoCypress\cypress\e2e      │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  ExcluirCadastro.cy.js                                                           (1 of 4)
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     39 seconds                                                                       │
+  │ Spec Ran:     ExcluirCadastro.cy.js                                                            │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  RealizarCadastro.cy.js                                                          (2 of 4)
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        2                                                                                │
+  │ Passing:      2                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     27 seconds                                                                       │
+  │ Spec Ran:     RealizarCadastro.cy.js                                                           │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  RealizarCompra.cy.js                                                            (3 of 4)
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     33 seconds                                                                       │
+  │ Spec Ran:     RealizarCompra.cy.js                                                             │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  RealizarLogin.cy.js                                                             (4 of 4)
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     46 seconds                                                                       │
+  │ Spec Ran:     RealizarLogin.cy.js                                                              │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  ExcluirCadastro.cy.js                    00:39        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  RealizarCadastro.cy.js                   00:27        2        2        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  RealizarCompra.cy.js                     00:33        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  RealizarLogin.cy.js                      00:46        3        3        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        02:26        7        7        -        -        -
+
+
+jdiogenes@21LAPBRJ224Z2D5 MINGW64 ~/Downloads/MeuProjetoCypress/ProjetoCypress (main)
+$ npm run report:allure
+
+> projetocypress@1.0.0 report:allure
+> allure generate allure-results --clean -o allure-report && allure open allure-report
+
+Report successfully generated to allure-report
+Starting web server...
+Server started at <http://127.0.0.1:64889>. Press <Ctrl+C> to exit
+
+
+jdiogenes@21LAPBRJ224Z2D5 MINGW64 ~/Downloads/MeuProjetoCypress/ProjetoCypress (main)
+$
+jdiogenes@21LAPBRJ224Z2D5 MINGW64 ~/Downloads/MeuProjetoCypress/ProjetoCypress (main)
+$ npm run cy:run
+
+> projetocypress@1.0.0 cy:run
+> npx cypress run --browser=chrome --spec cypress/e2e --reporter mocha-allure-reporter
+
+
+
+DevTools listening on ws://127.0.0.1:62919/devtools/browser/df5ce544-fbf8-4ca0-b6f4-e08f71c0d4cd
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        14.0.0                                                                         │
+  │ Browser:        Chrome 139 (headless)                                                          │
+  │ Node Version:   v22.17.1 (C:\Program Files\nodejs\node.exe)                                    │
+$diogenes@21LAPBRJ224Z2D5 MINGW64 ~/Downloads/MeuProjetoCypress/ProjetoCypress (main)t  -        -─┘

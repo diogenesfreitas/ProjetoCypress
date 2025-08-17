@@ -1,0 +1,14 @@
+{
+  "users": {
+    "userValido": "diogenes@gmail.com",
+    "userInvalido": "teste@gmail.com"
+  },
+  "passwords": {
+    "passwordValido": "12345678",
+    "passwordInvalido": "123"
+  },
+  "textsCredenciais": {
+    "userLogado": "Logged in as Diógenes",
+    "loginInvalido": "Your email or password is incorrect!"
+  }
+}

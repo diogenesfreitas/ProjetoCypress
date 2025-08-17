@@ -1,0 +1,23 @@
+<?xml version='1.0'?>
+<ns2:test-suite xmlns:ns2='urn:model.allure.qatools.yandex.ru' start='1755470367520' stop='1755470395195'>
+    <name>Realizar Cadastro</name>
+    <title>Realizar Cadastro</title>
+    <test-cases>
+        <test-case start='1755470367520' status='passed' stop='1755470389229'>
+            <name>Realizar cadastro com sucesso</name>
+            <title>Realizar cadastro com sucesso</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+        <test-case start='1755470389290' status='passed' stop='1755470395194'>
+            <name>Realizar cadastro com e-mail/usuário já existente</name>
+            <title>Realizar cadastro com e-mail/usuário já existente</title>
+            <labels/>
+            <parameters/>
+            <steps/>
+            <attachments/>
+        </test-case>
+    </test-cases>
+</ns2:test-suite>

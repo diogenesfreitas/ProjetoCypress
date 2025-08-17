@@ -1,0 +1,37 @@
+{
+    "dados": {
+        "name": "Diógenes",
+        "email": "diogenes@gmail.com",
+        "dayBirth": "12",
+        "monthBirth": "October",
+        "yearBirth": "1950",
+        "firstName": "Diógenes",
+        "lastName": "Freitas",
+        "company": "MyCompany",
+        "address": "Rua Projeto Cypress, 123",
+        "address2": "Centro",
+        "country": "New Zealand",
+        "state": "Northland",
+        "city": "Auckland",
+        "zipcode": "06160618",
+        "mobileNumber": "(99) 99999-9999"
+    },
+    "pagamento": {
+        "nameCard": "DIOGENES FREITAS",
+        "cardNumber": "9999 8888 7777 6666",
+        "CardCvc": "999",
+        "cardExpiryMonth": "12",
+        "cardExpiryYear": "9999"
+    },
+    "textsCadastro": {
+        "labelNewUser": "New User Signup!",
+        "labelDadosConta": "Enter Account Information",
+        "labelUsuarioJaCadastrado": "Email Address already exist!",
+        "mensagemContaCriada": "Account Created!",
+        "mensagemContaDeletada": "Account Deleted!"
+    },
+    "textsPedido": {
+        "comentario": "Testando a compra de produtos.",
+        "labelPedidoRealizado": "Order Placed!"
+    }
+}
